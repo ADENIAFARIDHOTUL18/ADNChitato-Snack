@@ -252,6 +252,20 @@
                 android:textColor="@color/white"
                 android:textSize="18sp"
                 app:backgroundTint="@null" />
+            <!-- Tombol share -->
+            <Button
+                android:id="@+id/btnShare"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_button_matcha"
+                android:elevation="4dp"
+                android:fontFamily="@font/chewy"
+                android:text="@string/btn_share"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                app:backgroundTint="@null" />
 
             <!-- ruang supaya tombol tidak tertutup semak -->
             <View

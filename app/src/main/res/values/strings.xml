@@ -43,5 +43,11 @@
     <string name="nav_home">Home</string>
     <string name="nav_detail">Snack</string>
     <string name="nav_profile">Profil</string>
-
+    <string name="btn_share">📤 Bagikan Info Snack</string>
+    <string name="share_title">Bagikan lewat</string>
+    <string name="share_text">🍟 %1$s\nEnergi: %2$s\nLemak: %3$s\nKarbohidrat: %4$s\nNatrium: %5$s\n\nCek selengkapnya di aplikasi ADN-Chitato!</string>
+    <string name="calc_title">🧮 Kalkulator Gizi</string>
+    <string name="calc_subtitle">Geser untuk memilih jumlah bungkus</string>
+    <string name="calc_pack">%1$d bungkus</string>
+    <string name="calc_result">Energi: %1$d kkal\nLemak: %2$d g\nKarbohidrat: %3$d g\nNatrium: %4$d mg</string>
 </resources>
