@@ -1,8 +1,10 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+<resources>
     <style name="Theme.ADNChitato" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/green_dark</item>
-        <item name="colorPrimaryVariant">@color/green_dark</item>
+        <item name="colorPrimary">@color/sawit_green_primary</item>
+        <item name="colorPrimaryVariant">@color/sawit_green_dark</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="android:statusBarColor">@color/green_dark</item>
+        <item name="colorSecondary">@color/sawit_gold</item>
+        <item name="android:statusBarColor">@color/sawit_green_dark</item>
+        <item name="android:windowBackground">@color/sawit_bg_page</item>
     </style>
 </resources>

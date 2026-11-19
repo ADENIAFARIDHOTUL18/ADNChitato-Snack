@@ -11,15 +11,16 @@ class SplashActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_splash)
 
+        val session = SessionManager(this)
+
         Handler(Looper.getMainLooper()).postDelayed({
-            val session = SessionManager(this)
-            val nextActivity = if (session.isLoggedIn()) {
-                Intent(this, MainActivity::class.java)
-            } else {
-                Intent(this, LoginActivity::class.java)
+            val tujuan = when {
+                session.isLoggedIn() -> MainActivity::class.java
+                !session.isOnboardingDone() -> OnboardingActivity::class.java
+                else -> LoginActivity::class.java
             }
-            startActivity(nextActivity)
+            startActivity(Intent(this, tujuan))
             finish()
-        }, 2000)
+        }, 1800)
     }
 }

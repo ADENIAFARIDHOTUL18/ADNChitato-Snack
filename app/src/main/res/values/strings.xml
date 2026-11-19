@@ -1,53 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ADN-Chitato</string>
-    <string name="btn_my_project">klik disini</string>
-    <string name="snack_name">Chitato</string>
-    <string name="app_title">Chitato Lite\nGurihnya Bikin Nagih!</string>
-    <string name="app_subtitle">Keripik Kentang Renyah, Rasa Meledak di Mulut!</string>
-    <string name="app_footer">Chitato — Cemilan Favorit Sejak Dulu</string>
+    <string name="app_name">SIMTOS - Sistem Toke Sawit</string>
+    <string name="brand_title">SISTEM TOKE SAWIT</string>
+    <string name="brand_subtitle">UD. Toke Sawit Berkah</string>
+    <string name="brand_admin">SIMTOS ADMIN</string>
 
-    <string name="snack_composition">
-        Kentang, Minyak Nabati, Bumbu Perisa (mengandung Penguat Rasa
-        Mononatrium Glutamat, Dinatrium Inosinat, Dinatrium Guanilat), Perisa Sintetik.
-    </string>
-    <string name="splash_title">ADN Chitato</string>
-    <string name="login_title">Login</string>
-    <string name="hint_username">👤  Username</string>
-    <string name="hint_password">🔒  Password</string>
-    <string name="btn_login">Masuk</string>
-    <string name="error_login">Username atau password salah</string>
+    <!-- Login -->
+    <string name="login_subtitle">Masuk ke Panel Operasional RAM Sawit</string>
+    <string name="hint_username">Username Admin (admin)</string>
+    <string name="hint_password">Password (12345)</string>
+    <string name="btn_login">MASUK KE SISTEM</string>
     <string name="error_empty">Username dan password wajib diisi</string>
-    <string name="btn_logout">Logout</string>
+    <string name="error_login">Username atau password salah</string>
+
+    <!-- Navigasi Bawah (5 Tab) -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_timbangan">Timbangan</string>
+    <string name="nav_harga">Harga Sawit</string>
+    <string name="nav_kasbon">Kasbon</string>
+    <string name="nav_laporan">Laporan</string>
+
+    <!-- Tombol & judul yang sebelumnya hilang -->
+    <string name="btn_share">Bagikan Info Mutu</string>
     <string name="btn_profile">Profil Developer</string>
+    <string name="btn_logout">Keluar</string>
+    <string name="calc_title">Simulasi Hasil Panen</string>
+    <string name="calc_subtitle">Geser untuk mengubah berat TBS</string>
+
+    <!-- Biodata Developer -->
     <string name="profile_name">Adenia Faridhotul Musthofa</string>
-    <string name="profile_class">3 TI F</string>
+    <string name="profile_class">3 TI F • Politeknik Caltex Riau</string>
     <string name="profile_hobby">🍳 Memasak dan 💄 Make up</string>
     <string name="profile_social">Instagram: @deenia_a</string>
     <string name="profile_strength">Kekuatan terbesar: Teliti dan konsisten belajar hal baru</string>
-    <string name="label_energi">Energi Total</string>
-    <string name="value_energi">90 kkal</string>
-    <string name="label_lemak">Lemak Total</string>
-    <string name="value_lemak">5g</string>
-    <string name="label_karbo">Karbohidrat Total</string>
-    <string name="value_karbo">10g</string>
-    <string name="label_natrium">Natrium</string>
-    <string name="value_natrium">105mg</string>
-    <string name="splash_subtitle">Kenali snack favoritmu</string>
-    <string name="splash_loading">Memuat…</string>
-    <string name="splash_tagline">🍟 Keripik kentang favoritmu, dalam satu genggaman</string>
-    <string name="splash_badge">🔥 Snack favorit</string>
-    <string name="splash_headline">Rasa yang\nBikin nagih.</string>
-    <string name="splash_tagline_new">Keripik kentang renyah.\nGurih di setiap gigitan.</string>
-    <string name="login_subtitle">Masuk untuk lanjut jajan 🍟</string>
-    <string name="nav_home">Home</string>
-    <string name="nav_detail">Snack</string>
-    <string name="nav_profile">Profil</string>
-    <string name="btn_share">📤 Bagikan Info Snack</string>
-    <string name="share_title">Bagikan lewat</string>
-    <string name="share_text">🍟 %1$s\nEnergi: %2$s\nLemak: %3$s\nKarbohidrat: %4$s\nNatrium: %5$s\n\nCek selengkapnya di aplikasi ADN-Chitato!</string>
-    <string name="calc_title">🧮 Kalkulator Gizi</string>
-    <string name="calc_subtitle">Geser untuk memilih jumlah bungkus</string>
-    <string name="calc_pack">%1$d bungkus</string>
-    <string name="calc_result">Energi: %1$d kkal\nLemak: %2$d g\nKarbohidrat: %3$d g\nNatrium: %4$d mg</string>
+
+    <!-- Info Mutu TBS Sawit & Simulasi Slider -->
+    <string name="snack_name">TBS Kelapa Sawit Unggul (Tenera)</string>
+    <string name="value_energi" formatted="false">22% – 24% (Rendemen CPO)</string>
+    <string name="value_lemak">Fraksi 2–3 (Brondolan Segar)</string>
+    <string name="value_karbo" formatted="false">Maks. 3% (Potongan Sortasi)</string>
+    <string name="value_natrium">Grade A – Standar Pabrik PKS</string>
+    <string name="share_title">Bagikan Info Mutu TBS Sawit</string>
+    <string name="share_text">Info Mutu %1$s:\n• Rendemen: %2$s\n• Kematangan: %3$s\n• Sortasi: %4$s\n• Kategori: %5$s</string>
+    <string name="calc_pack">Simulasi Berat Panen: %1$d Kuintal (100 Kg/Kuintal)</string>
+    <string name="calc_result">Estimasi Hasil:\n• Estimasi Harga TBS : Rp %1$d\n• Estimasi Minyak CPO : %2$d Kg\n• Estimasi Inti Kernel : %3$d Kg\n• Potongan Sortasi (3%%) : %4$d Kg</string>
 </resources>

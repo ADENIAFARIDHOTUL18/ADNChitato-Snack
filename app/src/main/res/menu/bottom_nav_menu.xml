@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
-        android:id="@+id/nav_home"
+        android:id="@+id/nav_dashboard"
         android:icon="@drawable/ic_nav_home"
-        android:title="@string/nav_home" />
+        android:title="@string/nav_dashboard" />
     <item
-        android:id="@+id/nav_snack"
-        android:icon="@drawable/ic_nav_star"
-        android:title="@string/nav_detail" />
+        android:id="@+id/nav_timbangan"
+        android:icon="@drawable/ic_nav_scale"
+        android:title="@string/nav_timbangan" />
     <item
-        android:id="@+id/nav_profile"
-        android:icon="@drawable/ic_nav_person"
-        android:title="@string/nav_profile" />
+        android:id="@+id/nav_harga"
+        android:icon="@drawable/ic_nav_price"
+        android:title="@string/nav_harga" />
+    <item
+        android:id="@+id/nav_kasbon"
+        android:icon="@drawable/ic_nav_wallet"
+        android:title="@string/nav_kasbon" />
+    <item
+        android:id="@+id/nav_laporan"
+        android:icon="@drawable/ic_nav_report"
+        android:title="@string/nav_laporan" />
 </menu>

@@ -2,43 +2,63 @@ package com.example.adn_chitato
 
 import android.content.Intent
 import android.os.Bundle
-import android.widget.Button
-import android.widget.EditText
-import android.widget.TextView
+import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import com.example.adn_chitato.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
 
-    private val validUsername = "admin"
-    private val validPassword = "12345"
+    private lateinit var binding: ActivityLoginBinding
+    private lateinit var session: SessionManager
+
+    private val registerLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            if (result.resultCode == RESULT_OK) {
+                val emailBaru = result.data?.getStringExtra("EXTRA_EMAIL")
+                    ?: session.getRegisteredEmail()
+
+                if (!emailBaru.isNullOrEmpty()) {
+                    binding.etUsername.setText(emailBaru)
+                    binding.etPassword.text?.clear()
+                    binding.etPassword.requestFocus()
+                }
+            }
+        }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_login)
+        binding = ActivityLoginBinding.inflate(layoutInflater)
+        setContentView(binding.root)
 
-        val etUsername = findViewById<EditText>(R.id.etUsername)
-        val etPassword = findViewById<EditText>(R.id.etPassword)
-        val tvError = findViewById<TextView>(R.id.tvError)
-        val btnLogin = findViewById<Button>(R.id.btnLogin)
+        session = SessionManager(this)
 
-        btnLogin.setOnClickListener {
-            val username = etUsername.text.toString().trim()
-            val password = etPassword.text.toString().trim()
+        val savedEmail = session.getRegisteredEmail()
+        if (!savedEmail.isNullOrEmpty()) {
+            binding.etUsername.setText(savedEmail)
+            binding.etPassword.text?.clear()
+        }
 
-            if (username.isEmpty() || password.isEmpty()) {
-                tvError.text = getString(R.string.error_empty)
+        binding.btnLogin.setOnClickListener {
+            val userOrEmail = binding.etUsername.text.toString().trim()
+            val password = binding.etPassword.text.toString().trim()
+
+            if (userOrEmail.isEmpty() || password.isEmpty()) {
+                Toast.makeText(this, getString(R.string.error_empty), Toast.LENGTH_SHORT).show()
                 return@setOnClickListener
             }
 
-            if (username == validUsername && password == validPassword) {
-                val session = SessionManager(this)
-                session.setLogin(true, username)
-
+            if (session.checkLogin(userOrEmail, password)) {
+                session.setLogin(true, userOrEmail)
                 startActivity(Intent(this, MainActivity::class.java))
                 finish()
             } else {
-                tvError.text = getString(R.string.error_login)
+                Toast.makeText(this, "Email/Username atau password salah!", Toast.LENGTH_SHORT).show()
             }
+        }
+
+        binding.tvKeRegister.setOnClickListener {
+            registerLauncher.launch(Intent(this, RegisterActivity::class.java))
         }
     }
 }

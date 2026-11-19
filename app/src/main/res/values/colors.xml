@@ -1,25 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="green_light">#EAF6D2</color>
-    <color name="green_mid">#B7DE7C</color>
-    <color name="green_dark">#7CB342</color>
-    <color name="purple_dark">#3D1B4A</color>
-    <color name="purple_darker">#2A1033</color>
-    <color name="cream">#FFFDF5</color>
+    <!-- Palet Utama SIMTOS (Sistem Toke Sawit) -->
+    <color name="sawit_green_primary">#1B3B2B</color>
+    <color name="sawit_green_dark">#132A1E</color>
+    <color name="sawit_green_mid">#2A5740</color>
+    <color name="sawit_green_soft">#E6F0EC</color>
+    <color name="sawit_bg_page">#F3F6F4</color>
+    <color name="sawit_border">#DCE5DF</color>
+
+    <!-- Aksen -->
+    <color name="sawit_gold">#E59800</color>
+    <color name="sawit_gold_soft">#FEF3C7</color>
+    <color name="sawit_teal">#0D9488</color>
+    <color name="sawit_teal_soft">#CCFBF1</color>
+    <color name="sawit_blue">#0284C7</color>
+    <color name="sawit_blue_soft">#E0F2FE</color>
+    <color name="sawit_red">#DC2626</color>
+    <color name="sawit_red_soft">#FEE2E2</color>
+
+    <!-- Teks & Netral -->
     <color name="white">#FFFFFF</color>
-    <color name="text_dark">#2B2B2B</color>
-    <color name="text_muted">#6B6B6B</color>
-    <color name="bar_track">#E4E4E4</color>
-    <color name="input_bg">#F5F5F5</color>
-    <color name="pink_soft">#F6DCE3</color>
-    <color name="pink_dark">#C2567B</color>
-    <color name="green_deep">#1F3D0F</color>
-    <color name="green_pale_text">#D9ECC4</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+
+    <!-- Warna lama (matcha) yang masih dipakai layout/drawable -->
+    <color name="matcha_green">#1B3B2B</color>
+    <color name="matcha_green_dark">#132A1E</color>
+    <color name="matcha_leaf">#2A5740</color>
+    <color name="matcha_cream">#F3F6F4</color>
+    <color name="matcha_error">#DC2626</color>
+    <color name="green_dark">#132A1E</color>
+    <color name="green_mid">#2A5740</color>
+    <color name="green_light">#E6F0EC</color>
+    <color name="cream">#F3F6F4</color>
+    <color name="input_bg">#FFFFFF</color>
+    <color name="bar_track">#DCE5DF</color>
     <color name="white_overlay">#33FFFFFF</color>
-    <color name="matcha_cream">#F2EEBF</color>
-    <color name="matcha_leaf">#E3E0A2</color>
-    <color name="matcha_green">#4C7A2A</color>
-    <color name="matcha_green_dark">#3A6420</color>
-    <color name="matcha_hint">#8A9A6B</color>
-    <color name="matcha_error">#C0392B</color>
 </resources>

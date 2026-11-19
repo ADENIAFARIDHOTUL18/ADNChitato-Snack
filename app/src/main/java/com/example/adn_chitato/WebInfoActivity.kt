@@ -1,25 +1,28 @@
 package com.example.adn_chitato
 
-import android.annotation.SuppressLint
 import android.os.Bundle
-import android.webkit.WebView
 import android.webkit.WebViewClient
 import androidx.appcompat.app.AppCompatActivity
-import com.google.android.material.appbar.MaterialToolbar
+import com.example.adn_chitato.databinding.ActivityWebInfoBinding
 
-@SuppressLint("SetJavaScriptEnabled")
 class WebInfoActivity : AppCompatActivity() {
+
+    private lateinit var binding: ActivityWebInfoBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_web_info)
+        binding = ActivityWebInfoBinding.inflate(layoutInflater)
+        setContentView(binding.root)
 
-        val toolbar = findViewById<MaterialToolbar>(R.id.toolbar)
-        setSupportActionBar(toolbar)
-        toolbar.setNavigationOnClickListener { finish() }
+        binding.toolbar.setNavigationOnClickListener {
+            finish()
+        }
 
-        val webView = findViewById<WebView>(R.id.webView)
-        webView.webViewClient = WebViewClient()
-        webView.settings.javaScriptEnabled = true
-        webView.loadUrl("https://id.wikipedia.org/wiki/Keripik_kentang")
+        binding.webView.apply {
+            settings.javaScriptEnabled = true
+            settings.domStorageEnabled = true
+            webViewClient = WebViewClient()
+            loadUrl("https://www.infosawit.com")
+        }
     }
 }
