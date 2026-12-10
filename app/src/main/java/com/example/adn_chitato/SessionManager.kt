@@ -61,9 +61,21 @@ class SessionManager(context: Context) {
 
     fun isLoggedIn(): Boolean = prefs.getBoolean(KEY_IS_LOGIN, false)
 
+    fun isLogin(): Boolean = isLoggedIn()
+
+    fun getNama(): String = prefs.getString(KEY_NAMA, "Admin RAM Sawit") ?: "Admin RAM Sawit"
+
+    fun getEmail(): String = prefs.getString(KEY_EMAIL, "admin@simtos.id") ?: "admin@simtos.id"
+
     fun getRegisteredEmail(): String? = prefs.getString(KEY_EMAIL, null)
 
     fun logout() {
-        prefs.edit().putBoolean(KEY_IS_LOGIN, false).apply()
+        prefs.edit().apply {
+            putBoolean(KEY_IS_LOGIN, false)
+            putBoolean(KEY_ONBOARDING, false)
+            apply()
+        }
     }
+
+    fun clearSession() = logout()
 }

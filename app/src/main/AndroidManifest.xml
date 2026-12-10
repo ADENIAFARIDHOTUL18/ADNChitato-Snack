@@ -46,25 +46,15 @@
             android:name=".ProfileDeveloperActivity"
             android:exported="false" />
         <activity
-            android:name=".OnboardingItem"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".OnboardingAdapter"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
             android:name=".OnboardingActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
-            android:name=".TransaksiTimbang"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+            android:name=".TimbanganCrudActivity"
+            android:exported="false" />
         <activity
-            android:name=".TransaksiTimbangAdapter"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+            android:name=".KasbonCrudActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

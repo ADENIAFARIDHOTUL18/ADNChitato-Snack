@@ -7,7 +7,6 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import com.example.adn_chitato.databinding.FragmentHomeBinding
-import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class HomeFragment : Fragment() {
 
@@ -26,18 +25,18 @@ class HomeFragment : Fragment() {
 
         val session = SessionManager(requireContext())
 
+        // Timbangan TBS -> CRUD tabel timbangan (Supabase)
         binding.gridTimbangan.setOnClickListener {
-            requireActivity().findViewById<BottomNavigationView>(R.id.bottomNav)
-                .selectedItemId = R.id.nav_timbangan
+            startActivity(Intent(requireContext(), TimbanganCrudActivity::class.java))
         }
 
         binding.gridMutu.setOnClickListener {
             startActivity(Intent(requireContext(), SnackDetailActivity::class.java))
         }
 
+        // Kasbon Petani -> CRUD tabel kasbon (Supabase)
         binding.gridKasbon.setOnClickListener {
-            requireActivity().findViewById<BottomNavigationView>(R.id.bottomNav)
-                .selectedItemId = R.id.nav_kasbon
+            startActivity(Intent(requireContext(), KasbonCrudActivity::class.java))
         }
 
         binding.gridProfile.setOnClickListener {

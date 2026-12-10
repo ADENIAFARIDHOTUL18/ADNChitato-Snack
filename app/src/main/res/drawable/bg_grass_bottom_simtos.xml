@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="110dp"
+    android:viewportWidth="360"
+    android:viewportHeight="110">
+
+    <!-- Layer 1: Semak belakang (Hijau Sedang #26533D) -->
+    <path
+        android:fillColor="#26533D"
+        android:pathData="M0,110 L0,62
+            Q22,35 50,55
+            Q82,25 118,52
+            Q152,20 192,48
+            Q230,22 268,50
+            Q302,28 335,54
+            Q350,42 360,55
+            L360,110 Z" />
+
+    <!-- Layer 2: Semak depan (Hijau Tua Primary Dark #1B3B2B) -->
+    <path
+        android:fillColor="#1B3B2B"
+        android:pathData="M0,110 L0,78
+            Q30,52 68,72
+            Q105,42 145,68
+            Q185,45 225,70
+            Q265,44 305,68
+            Q335,52 360,72
+            L360,110 Z" />
+</vector>

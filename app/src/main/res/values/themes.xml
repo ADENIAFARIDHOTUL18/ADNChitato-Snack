@@ -6,5 +6,6 @@
         <item name="colorSecondary">@color/sawit_gold</item>
         <item name="android:statusBarColor">@color/sawit_green_dark</item>
         <item name="android:windowBackground">@color/sawit_bg_page</item>
+        <item name="android:fontFamily">@font/poppins</item>
     </style>
 </resources>

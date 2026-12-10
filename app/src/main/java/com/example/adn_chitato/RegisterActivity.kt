@@ -6,6 +6,7 @@ import android.util.Patterns
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.example.adn_chitato.databinding.ActivityRegisterBinding
+import org.json.JSONObject
 
 class RegisterActivity : AppCompatActivity() {
 
@@ -43,19 +44,37 @@ class RegisterActivity : AppCompatActivity() {
                     binding.etRegConfirmPassword.requestFocus()
                 }
                 else -> {
-                    session.registerUser(nama, email, username, password)
+                    binding.btnDaftar.isEnabled = false
 
-                    val resultIntent = Intent().apply {
-                        putExtra("EXTRA_EMAIL", email)
+                    val body = JSONObject()
+                        .put("nama", nama)
+                        .put("email", email)
+                        .put("username", username)
+                        .put("password", password)
+                        .toString()
+
+                    // INSERT ke tabel users di Supabase
+                    SupabaseClient.request("POST", "users", body) { ok, res ->
+                        binding.btnDaftar.isEnabled = true
+                        if (ok) {
+                            // tetap simpan lokal supaya Login yang sekarang tetap jalan
+                            session.registerUser(nama, email, username, password)
+
+                            val resultIntent = Intent().apply {
+                                putExtra("EXTRA_EMAIL", email)
+                            }
+                            setResult(RESULT_OK, resultIntent)
+
+                            Toast.makeText(
+                                this,
+                                "Registrasi berhasil! Silakan masuk dengan $email",
+                                Toast.LENGTH_SHORT
+                            ).show()
+                            finish()
+                        } else {
+                            Toast.makeText(this, "Gagal daftar: $res", Toast.LENGTH_LONG).show()
+                        }
                     }
-                    setResult(RESULT_OK, resultIntent)
-
-                    Toast.makeText(
-                        this,
-                        "Registrasi berhasil! Silakan masuk dengan $email",
-                        Toast.LENGTH_SHORT
-                    ).show()
-                    finish()
                 }
             }
         }

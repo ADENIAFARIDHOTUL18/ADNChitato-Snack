@@ -57,7 +57,7 @@ class LoginActivity : AppCompatActivity() {
             }
         }
 
-        binding.tvKeRegister.setOnClickListener {
+        binding.root.setOnClickListener {
             registerLauncher.launch(Intent(this, RegisterActivity::class.java))
         }
     }

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Latar belakang dasar hijau mint lembut dari Grand Desain -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#E5F2EB" />
+        </shape>
+    </item>
+
+    <!-- Ornamen kelopak/daun melayang kiri atas -->
+    <item
+        android:width="34dp"
+        android:height="18dp"
+        android:gravity="top|start"
+        android:left="36dp"
+        android:top="48dp">
+        <rotate android:fromDegrees="-35">
+            <shape android:shape="oval">
+                <solid android:color="#1A26533D" />
+            </shape>
+        </rotate>
+    </item>
+
+    <!-- Ornamen kelopak/daun melayang kanan atas -->
+    <item
+        android:width="38dp"
+        android:height="20dp"
+        android:gravity="top|end"
+        android:right="42dp"
+        android:top="95dp">
+        <rotate android:fromDegrees="40">
+            <shape android:shape="oval">
+                <solid android:color="#1A26533D" />
+            </shape>
+        </rotate>
+    </item>
+
+    <!-- Ornamen kecil dekat subjudul -->
+    <item
+        android:width="24dp"
+        android:height="13dp"
+        android:gravity="top|start"
+        android:left="75dp"
+        android:top="135dp">
+        <rotate android:fromDegrees="-15">
+            <shape android:shape="oval">
+                <solid android:color="#1A26533D" />
+            </shape>
+        </rotate>
+    </item>
+
+    <!-- Ornamen kelopak melayang kiri bawah -->
+    <item
+        android:width="30dp"
+        android:height="16dp"
+        android:gravity="bottom|start"
+        android:bottom="165dp"
+        android:left="28dp">
+        <rotate android:fromDegrees="-25">
+            <shape android:shape="oval">
+                <solid android:color="#1A26533D" />
+            </shape>
+        </rotate>
+    </item>
+
+    <!-- Ornamen kelopak melayang kanan bawah -->
+    <item
+        android:width="28dp"
+        android:height="15dp"
+        android:gravity="bottom|end"
+        android:bottom="140dp"
+        android:right="32dp">
+        <rotate android:fromDegrees="30">
+            <shape android:shape="oval">
+                <solid android:color="#1A26533D" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

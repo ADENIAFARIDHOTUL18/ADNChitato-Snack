@@ -1,25 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F6F5"
+    android:background="#F4F8F6"
     android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:paddingBottom="24dp">
+        android:paddingBottom="28dp">
 
-        <!-- Header dengan Custom Background Drawable -->
+        <!-- 1. HEADER UTAMA DENGAN GRADASI HIJAU SAWIT -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/bg_header_simtos"
+            android:elevation="6dp"
             android:orientation="vertical"
-            android:padding="20dp">
+            android:paddingStart="20dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="26dp">
 
+            <!-- Baris Atas: Logo Bulat + Nama RAM + Badge Role -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -27,16 +32,18 @@
                 android:orientation="horizontal">
 
                 <androidx.cardview.widget.CardView
-                    android:layout_width="54dp"
-                    android:layout_height="54dp"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
                     app:cardBackgroundColor="#FFFFFF"
-                    app:cardCornerRadius="14dp"
-                    app:cardElevation="0dp">
+                    app:cardCornerRadius="15dp"
+                    app:cardElevation="2dp">
 
                     <ImageView
+                        android:id="@+id/ivLogoHome"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
-                        android:padding="4dp"
+                        android:contentDescription="Logo SIMTOS"
+                        android:padding="6dp"
                         android:scaleType="fitCenter"
                         android:src="@drawable/logo_simtos" />
                 </androidx.cardview.widget.CardView>
@@ -51,40 +58,50 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
                         android:text="SISTEM TOKE SAWIT"
                         android:textColor="#FFFFFF"
-                        android:textSize="17sp"
+                        android:textSize="16sp"
                         android:textStyle="bold" />
 
                     <TextView
+                        android:id="@+id/tvSubtitleToko"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
                         android:text="UD. Toke Sawit Berkah"
-                        android:textColor="#CBE3D5"
+                        android:textColor="#CBE3D6"
                         android:textSize="12sp" />
                 </LinearLayout>
 
                 <TextView
+                    android:id="@+id/tvBadgeRole"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="#26523C"
-                    android:paddingHorizontal="10dp"
-                    android:paddingVertical="5dp"
+                    android:background="@drawable/bg_card_harga_glass"
+                    android:fontFamily="@font/poppins"
+                    android:paddingStart="12dp"
+                    android:paddingTop="5dp"
+                    android:paddingEnd="12dp"
+                    android:paddingBottom="5dp"
                     android:text="ADMIN"
                     android:textColor="#FBBF24"
                     android:textSize="11sp"
                     android:textStyle="bold" />
             </LinearLayout>
 
-            <!-- Info Harga TBS -->
+            <!-- Kartu Harga TBS Pabrik Hari Ini -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:background="#234B37"
+                android:layout_marginTop="18dp"
+                android:background="@drawable/bg_card_harga_glass"
                 android:gravity="center_vertical"
                 android:orientation="horizontal"
-                android:padding="14dp">
+                android:paddingStart="16dp"
+                android:paddingTop="14dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="14dp">
 
                 <LinearLayout
                     android:layout_width="0dp"
@@ -95,14 +112,17 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
+                        android:fontFamily="@font/poppins"
                         android:text="Harga TBS Pabrik Hari Ini"
-                        android:textColor="#CBE3D5"
-                        android:textSize="12sp" />
+                        android:textColor="#D5EBE0"
+                        android:textSize="11.5sp" />
 
                     <TextView
+                        android:id="@+id/tvHargaTbsHeader"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
+                        android:fontFamily="@font/poppins"
                         android:text="Rp 2.450 /kg"
                         android:textColor="#FFFFFF"
                         android:textSize="22sp"
@@ -110,278 +130,428 @@
                 </LinearLayout>
 
                 <TextView
+                    android:id="@+id/tvTrenHarga"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:background="#15803D"
-                    android:paddingHorizontal="10dp"
-                    android:paddingVertical="4dp"
+                    android:background="@drawable/bg_input_simtos_rounded"
+                    android:backgroundTint="#16A34A"
+                    android:fontFamily="@font/poppins"
+                    android:paddingStart="10dp"
+                    android:paddingTop="5dp"
+                    android:paddingEnd="10dp"
+                    android:paddingBottom="5dp"
                     android:text="▲ +Rp 50"
                     android:textColor="#FFFFFF"
-                    android:textSize="12sp"
+                    android:textSize="11.5sp"
                     android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Ringkasan Operasional -->
+        <!-- 2. KARTU RINGKASAN OPERASIONAL (2 KOLOM) -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="16dp"
+            android:layout_marginStart="16dp"
             android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
             android:orientation="horizontal">
 
-            <LinearLayout
+            <!-- Kartu Kiri: TBS Masuk Hari Ini -->
+            <androidx.cardview.widget.CardView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginEnd="6dp"
                 android:layout_weight="1"
-                android:background="@drawable/bg_card_grid_simtos"
-                android:orientation="vertical"
-                android:padding="14dp">
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="3dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="TBS Masuk Hari Ini"
-                    android:textColor="#64748B"
-                    android:textSize="12sp" />
+                    android:orientation="horizontal">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="18.890 Kg"
-                    android:textColor="#1B3B2B"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#16A34A" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="Rp 46.280.500"
-                    android:textColor="#16A34A"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="12dp"
+                        android:paddingTop="14dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="14dp">
 
-            <LinearLayout
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/poppins"
+                            android:text="TBS Masuk Hari Ini"
+                            android:textColor="#64748B"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/tvTotalTbsMasuk"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:fontFamily="@font/poppins"
+                            android:text="18.890 Kg"
+                            android:textColor="#1B3B2B"
+                            android:textSize="17sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvTotalRupiahTbs"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:fontFamily="@font/poppins"
+                            android:text="Rp 46.280.500"
+                            android:textColor="#16A34A"
+                            android:textSize="11.5sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Kartu Kanan: Kasbon Berjalan -->
+            <androidx.cardview.widget.CardView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="6dp"
                 android:layout_weight="1"
-                android:background="@drawable/bg_card_grid_simtos"
-                android:orientation="vertical"
-                android:padding="14dp">
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="3dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
+                <LinearLayout
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Kasbon Berjalan"
-                    android:textColor="#64748B"
-                    android:textSize="12sp" />
+                    android:orientation="horizontal">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="Rp 8.052.000"
-                    android:textColor="#DC2626"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
+                    <View
+                        android:layout_width="5dp"
+                        android:layout_height="match_parent"
+                        android:background="#E59400" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="4 Petani Aktif"
-                    android:textColor="#D97706"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="12dp"
+                        android:paddingTop="14dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="14dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/poppins"
+                            android:text="Kasbon Berjalan"
+                            android:textColor="#64748B"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/tvTotalKasbon"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:fontFamily="@font/poppins"
+                            android:text="Rp 8.052.000"
+                            android:textColor="#DC2626"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvJumlahPetaniKasbon"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:fontFamily="@font/poppins"
+                            android:text="4 Petani Aktif"
+                            android:textColor="#D97706"
+                            android:textSize="11.5sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
         </LinearLayout>
 
-        <!-- Judul Grid Menu -->
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginTop="18dp"
-            android:text="Menu Cepat Operasional RAM"
-            android:textColor="#1E293B"
-            android:textSize="15sp"
-            android:textStyle="bold" />
-
-        <!-- GridLayout 2 Kolom dengan Background Drawable -->
-        <GridLayout
+        <!-- 3. JUDUL BAGIAN MENU CEPAT -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginHorizontal="12dp"
-            android:layout_marginTop="10dp"
-            android:columnCount="2"
-            android:rowCount="2">
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginEnd="20dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
 
-            <!-- Grid 1: Timbangan TBS -->
+            <View
+                android:layout_width="4dp"
+                android:layout_height="18dp"
+                android:background="#1B3B2B" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="@font/poppins"
+                android:text="Menu Cepat Operasional RAM"
+                android:textColor="#1B3B2B"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 4. GRIDLAYOUT 2x2 DENGAN BACKGROUND DRAWABLE -->
+        <GridLayout
+            android:id="@+id/gridMenuUtama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="14dp"
+            android:alignmentMode="alignMargins"
+            android:columnCount="2"
+            android:rowCount="2"
+            android:useDefaultMargins="false">
+
+            <!-- Item 1: Timbangan TBS (ID: gridTimbangan) -->
             <LinearLayout
                 android:id="@+id/gridTimbangan"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_margin="6dp"
-                android:background="@drawable/bg_card_grid_simtos"
+                android:background="@drawable/bg_grid_menu_simtos"
                 android:clickable="true"
+                android:elevation="2dp"
                 android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:paddingStart="12dp"
+                android:paddingTop="18dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="18dp">
 
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_nav_scale"
-                    app:tint="#1B3B2B" />
+                <FrameLayout
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_circle_logo_simtos"
+                    android:backgroundTint="#E5F2EB">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="Ikon Timbangan"
+                        android:src="@drawable/ic_nav_timbangan"
+                        app:tint="#1B3B2B" />
+                </FrameLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Timbangan TBS"
                     android:textColor="#1B3B2B"
-                    android:textSize="14sp"
+                    android:textSize="13.5sp"
                     android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Input &amp; Struk Sawit"
                     android:textColor="#64748B"
                     android:textSize="11sp" />
             </LinearLayout>
 
-            <!-- Grid 2: Standar Mutu & Sortasi -->
+            <!-- Item 2: Mutu & Harga TBS (ID: gridMutu) -->
             <LinearLayout
                 android:id="@+id/gridMutu"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_margin="6dp"
-                android:background="@drawable/bg_card_grid_simtos"
+                android:background="@drawable/bg_grid_menu_simtos"
                 android:clickable="true"
+                android:elevation="2dp"
                 android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:paddingStart="12dp"
+                android:paddingTop="18dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="18dp">
 
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_nav_price"
-                    app:tint="#E59400" />
+                <FrameLayout
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_circle_logo_simtos"
+                    android:backgroundTint="#FEF3C7">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="Ikon Harga"
+                        android:src="@drawable/ic_nav_harga"
+                        app:tint="#D97706" />
+                </FrameLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Mutu &amp; Harga TBS"
                     android:textColor="#1B3B2B"
-                    android:textSize="14sp"
+                    android:textSize="13.5sp"
                     android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Fraksi &amp; Info Sawit"
                     android:textColor="#64748B"
                     android:textSize="11sp" />
             </LinearLayout>
 
-            <!-- Grid 3: Data Kasbon -->
+            <!-- Item 3: Kasbon Petani (ID: gridKasbon) -->
             <LinearLayout
                 android:id="@+id/gridKasbon"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_margin="6dp"
-                android:background="@drawable/bg_card_grid_simtos"
+                android:background="@drawable/bg_grid_menu_simtos"
                 android:clickable="true"
+                android:elevation="2dp"
                 android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:paddingStart="12dp"
+                android:paddingTop="18dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="18dp">
 
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_nav_wallet"
-                    app:tint="#1B3B2B" />
+                <FrameLayout
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_circle_logo_simtos"
+                    android:backgroundTint="#E5F2EB">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="Ikon Kasbon"
+                        android:src="@drawable/ic_nav_kasbon"
+                        app:tint="#26533D" />
+                </FrameLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Kasbon Petani"
                     android:textColor="#1B3B2B"
-                    android:textSize="14sp"
+                    android:textSize="13.5sp"
                     android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Pinjaman &amp; Pupuk"
                     android:textColor="#64748B"
                     android:textSize="11sp" />
             </LinearLayout>
 
-            <!-- Grid 4: Profil Developer -->
+            <!-- Item 4: Profil Developer (ID: gridProfile) -->
             <LinearLayout
                 android:id="@+id/gridProfile"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_margin="6dp"
-                android:background="@drawable/bg_card_grid_simtos"
+                android:background="@drawable/bg_grid_menu_simtos"
                 android:clickable="true"
+                android:elevation="2dp"
                 android:focusable="true"
                 android:gravity="center"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:paddingStart="12dp"
+                android:paddingTop="18dp"
+                android:paddingEnd="12dp"
+                android:paddingBottom="18dp">
 
-                <ImageView
-                    android:layout_width="40dp"
-                    android:layout_height="40dp"
-                    android:src="@drawable/ic_nav_person"
-                    app:tint="#1B3B2B" />
+                <FrameLayout
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_circle_logo_simtos"
+                    android:backgroundTint="#E2E8F0">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="Ikon Profil"
+                        android:src="@drawable/ic_nav_profil"
+                        app:tint="#334155" />
+                </FrameLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
+                    android:layout_marginTop="10dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Profil Developer"
                     android:textColor="#1B3B2B"
-                    android:textSize="14sp"
+                    android:textSize="13.5sp"
                     android:textStyle="bold" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:fontFamily="@font/poppins"
                     android:text="Biodata Pembuat"
                     android:textColor="#64748B"
                     android:textSize="11sp" />
             </LinearLayout>
         </GridLayout>
 
-        <!-- Tombol Keluar -->
+        <!-- 5. TOMBOL KELUAR AKUN (LOGOUT) -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogout"
             style="@style/Widget.MaterialComponents.Button.OutlinedButton"
             android:layout_width="match_parent"
-            android:layout_height="48dp"
-            android:layout_marginHorizontal="18dp"
-            android:layout_marginTop="12dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginEnd="20dp"
+            android:fontFamily="@font/poppins"
             android:text="Keluar Akun (Logout)"
             android:textAllCaps="false"
             android:textColor="#DC2626"
-            app:cornerRadius="12dp"
-            app:strokeColor="#DC2626" />
+            android:textSize="13.5sp"
+            android:textStyle="bold"
+            app:backgroundTint="#FEF2F2"
+            app:cornerRadius="25dp"
+            app:strokeColor="#FCA5A5"
+            app:strokeWidth="1.2dp" />
+
     </LinearLayout>
-</ScrollView>
+</androidx.core.widget.NestedScrollView>
