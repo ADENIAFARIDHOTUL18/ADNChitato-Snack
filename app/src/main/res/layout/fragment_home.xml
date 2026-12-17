@@ -533,6 +533,20 @@
             </LinearLayout>
         </GridLayout>
 
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnKameraQr"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginEnd="20dp"
+            android:backgroundTint="#1B3B2B"
+            android:text="Kamera &amp; QR Code"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="13.5sp"
+            android:textStyle="bold" />
+
         <!-- 5. TOMBOL KELUAR AKUN (LOGOUT) -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogout"

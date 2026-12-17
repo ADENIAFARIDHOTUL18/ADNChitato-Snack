@@ -43,6 +43,10 @@ class HomeFragment : Fragment() {
             startActivity(Intent(requireContext(), ProfileDeveloperActivity::class.java))
         }
 
+        binding.btnKameraQr.setOnClickListener {
+            startActivity(Intent(requireContext(), KameraQrActivity::class.java))
+        }
+
         binding.btnLogout.setOnClickListener {
             session.logout()
             val intent = Intent(requireContext(), LoginActivity::class.java)

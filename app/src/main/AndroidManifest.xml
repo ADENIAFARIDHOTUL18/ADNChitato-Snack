@@ -2,6 +2,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
 
     <application
         android:allowBackup="true"
@@ -54,6 +59,9 @@
             android:exported="false" />
         <activity
             android:name=".KasbonCrudActivity"
+            android:exported="false" />
+        <activity
+            android:name=".KameraQrActivity"
             android:exported="false" />
     </application>
 
