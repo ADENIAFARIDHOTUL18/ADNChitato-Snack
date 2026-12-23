@@ -1,220 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="#F4F6F5"
-    android:fillViewport="true">
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:paddingBottom="24dp">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:background="#1B3B2B"
-            android:gravity="center_vertical"
-            android:orientation="horizontal"
-            android:padding="16dp">
-
-            <ImageView
-                android:layout_width="36dp"
-                android:layout_height="36dp"
-                android:background="#FFFFFF"
-                android:padding="3dp"
-                android:src="@drawable/logo_simtos" />
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
-                android:layout_weight="1"
-                android:orientation="vertical">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="TIMBANGAN TBS SAWIT"
-                    android:textColor="#FFFFFF"
-                    android:textSize="15sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Harga TBS Hari Ini: Rp 2.450 /kg"
-                    android:textColor="#FBBF24"
-                    android:textSize="12sp" />
-            </LinearLayout>
-        </LinearLayout>
-
-        <androidx.cardview.widget.CardView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="16dp"
-            app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="12dp"
-            app:cardElevation="2dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp">
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:background="#1B3B2B"
-                    android:gravity="center"
-                    android:padding="10dp"
-                    android:text="TIMBANG BUAH SAWIT BARU"
-                    android:textColor="#FFFFFF"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="14dp"
-                    android:text="NAMA PETANI / PEMASOK"
-                    android:textColor="#475569"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
-
-                <EditText
-                    android:id="@+id/etNamaPetani"
-                    android:layout_width="match_parent"
-                    android:layout_height="46dp"
-                    android:layout_marginTop="4dp"
-                    android:background="@android:drawable/edit_text"
-                    android:hint="Contoh: Pak Anton Santoso"
-                    android:inputType="textPersonName"
-                    android:paddingHorizontal="12dp"
-                    android:textSize="14sp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:text="BERAT BRUTO (KG)"
-                    android:textColor="#475569"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
-
-                <EditText
-                    android:id="@+id/etBeratBruto"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="4dp"
-                    android:background="@android:drawable/edit_text"
-                    android:hint="0"
-                    android:inputType="number"
-                    android:paddingHorizontal="12dp"
-                    android:text="1000"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:orientation="horizontal">
-
-                    <Button
-                        android:id="@+id/btnPlus100"
-                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                        android:layout_width="0dp"
-                        android:layout_height="40dp"
-                        android:layout_marginEnd="4dp"
-                        android:layout_weight="1"
-                        android:text="+100 Kg"
-                        android:textAllCaps="false"
-                        android:textColor="#1B3B2B"
-                        android:textSize="12sp" />
-
-                    <Button
-                        android:id="@+id/btnPlus500"
-                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                        android:layout_width="0dp"
-                        android:layout_height="40dp"
-                        android:layout_marginHorizontal="4dp"
-                        android:layout_weight="1"
-                        android:text="+500 Kg"
-                        android:textAllCaps="false"
-                        android:textColor="#1B3B2B"
-                        android:textSize="12sp" />
-
-                    <Button
-                        android:id="@+id/btnPlus1000"
-                        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                        android:layout_width="0dp"
-                        android:layout_height="40dp"
-                        android:layout_marginStart="4dp"
-                        android:layout_weight="1"
-                        android:text="+1 Ton"
-                        android:textAllCaps="false"
-                        android:textColor="#1B3B2B"
-                        android:textSize="12sp" />
-                </LinearLayout>
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="14dp"
-                    android:background="#F8FAFC"
-                    android:orientation="vertical"
-                    android:padding="12dp">
-
-                    <TextView
-                        android:id="@+id/tvPotonganSortasi"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:text="Potongan Sampah / Air (3%): 30 Kg (Netto: 970 Kg)"
-                        android:textColor="#64748B"
-                        android:textSize="12sp" />
-
-                    <TextView
-                        android:id="@+id/tvEstimasiBayar"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:text="Estimasi Uang Diterima: Rp 2.376.500"
-                        android:textColor="#1B3B2B"
-                        android:textSize="15sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
-
-                <Button
-                    android:id="@+id/btnSimpanTimbang"
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="14dp"
-                    android:backgroundTint="#1B3B2B"
-                    android:text="✓ SIMPAN TRANSAKSI"
-                    android:textColor="#FFFFFF"
-                    android:textStyle="bold" />
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginStart="16dp"
-            android:layout_marginBottom="8dp"
-            android:text="TRANSAKSI TERAKHIR HARI INI (RECYCLERVIEW)"
-            android:textColor="#1E293B"
-            android:textSize="13sp"
-            android:textStyle="bold" />
-
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvTransaksiTimbang"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginHorizontal="16dp"
-            android:nestedScrollingEnabled="false" />
-    </LinearLayout>
-</ScrollView>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_login_simtos_pattern" android:fitsSystemWindows="true">
+<ImageView android:layout_width="match_parent" android:layout_height="90dp" android:layout_gravity="bottom" android:scaleType="fitXY" android:src="@drawable/bg_grass_bottom_simtos" android:importantForAccessibility="no" />
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="100dp">
+<include android:id="@+id/header" layout="@layout/header_simtos" />
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Judul" android:text="Timbang Buah Sawit Baru" />
+<EditText android:id="@+id/etNamaPetani" style="@style/S.Input" android:hint="Nama petani / pemasok" android:inputType="text" android:text="" />
+<EditText android:id="@+id/etBeratBruto" style="@style/S.Input" android:hint="Berat bruto (Kg)" android:inputType="number" android:text="1000" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+<Button android:id="@+id/btnPlus100" style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="+100" />
+<Button android:id="@+id/btnPlus500" style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="+500" />
+<Button android:id="@+id/btnPlus1000" style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="+1000" />
+</LinearLayout>
+<TextView android:id="@+id/tvPotonganSortasi" style="@style/S.Teks" android:text="" />
+<TextView android:id="@+id/tvEstimasiBayar" style="@style/S.Judul" android:text="" />
+</LinearLayout>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnSimpanTimbang" style="@style/S.Tombol" android:text="Simpan Transaksi" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnKelola" style="@style/S.TombolHijau" android:text="Kelola Data Timbangan" />
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Judul" android:text="Transaksi Terakhir" />
+<androidx.recyclerview.widget.RecyclerView android:id="@+id/rvTransaksiTimbang" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+</LinearLayout>
+</LinearLayout>
+</androidx.core.widget.NestedScrollView>
+</FrameLayout>

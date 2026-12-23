@@ -1,24 +1,24 @@
 package com.example.adn_chitato
 
+import com.example.adn_chitato.databinding.ActivityMainBinding
 import android.os.Bundle
-import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
-import com.google.android.material.bottomnavigation.BottomNavigationView
 
 class MainActivity : AppCompatActivity() {
 
+    private lateinit var binding: ActivityMainBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_main)
-
-        val bottomNav = findViewById<BottomNavigationView>(R.id.bottomNav)
+        binding = ActivityMainBinding.inflate(layoutInflater)
+        setContentView(binding.root)
 
         if (savedInstanceState == null) {
             loadFragment(HomeFragment())
         }
 
-        bottomNav.setOnItemSelectedListener { item ->
+        binding.bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
                 R.id.nav_dashboard -> {
                     loadFragment(HomeFragment())
@@ -37,12 +37,8 @@ class MainActivity : AppCompatActivity() {
                     true
                 }
                 R.id.nav_laporan -> {
-                    Toast.makeText(
-                        this,
-                        "Rekap Hari Ini: Pembelian Rp 46,28 Jt | Kasbon Rp 8,05 Jt",
-                        Toast.LENGTH_LONG
-                    ).show()
-                    false
+                    loadFragment(LaporanFragment())
+                    true
                 }
                 else -> false
             }

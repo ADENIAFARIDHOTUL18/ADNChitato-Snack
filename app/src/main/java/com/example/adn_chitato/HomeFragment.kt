@@ -25,6 +25,9 @@ class HomeFragment : Fragment() {
 
         val session = SessionManager(requireContext())
 
+        binding.header.tvJudul.text = "Halo, ${session.getNama()}"
+        binding.header.btnBack.visibility = View.GONE
+
         // Timbangan TBS -> CRUD tabel timbangan (Supabase)
         binding.gridTimbangan.setOnClickListener {
             startActivity(Intent(requireContext(), TimbanganCrudActivity::class.java))
@@ -52,6 +55,23 @@ class HomeFragment : Fragment() {
             val intent = Intent(requireContext(), LoginActivity::class.java)
             intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
             startActivity(intent)
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        ambilData("timbangan") { list ->
+            val b = _binding ?: return@ambilData
+            if (list == null) return@ambilData
+            b.tvTotalTbsMasuk.text = "${list.sumOf { it.optDouble("berat_netto", 0.0) }} Kg"
+            b.tvTotalRupiahTbs.text = rupiah(list.sumOf { it.optDouble("total_bayar", 0.0) })
+        }
+        ambilData("kasbon") { list ->
+            val b = _binding ?: return@ambilData
+            if (list == null) return@ambilData
+            val aktif = list.filterNot { it.optString("status").equals("Lunas", true) }
+            b.tvTotalKasbon.text = rupiah(aktif.sumOf { it.optDouble("nominal", 0.0) })
+            b.tvJumlahPetaniKasbon.text = "${aktif.map { it.optString("nama_petani") }.distinct().size} Petani Aktif"
         }
     }
 

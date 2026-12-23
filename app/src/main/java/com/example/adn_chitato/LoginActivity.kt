@@ -50,15 +50,42 @@ class LoginActivity : AppCompatActivity() {
 
             if (session.checkLogin(userOrEmail, password)) {
                 session.setLogin(true, userOrEmail)
-                startActivity(Intent(this, MainActivity::class.java))
-                finish()
+                bukaDashboard()
+            } else {
+                loginSupabase(userOrEmail, password)
+            }
+        }
+
+        binding.tvDaftarSekarang.setOnClickListener {
+            registerLauncher.launch(Intent(this, RegisterActivity::class.java))
+        }
+    }
+
+    // Cek akun yang sudah daftar di tabel users Supabase
+    private fun loginSupabase(userOrEmail: String, password: String) {
+        binding.btnLogin.isEnabled = false
+        ambilData("users") { list ->
+            binding.btnLogin.isEnabled = true
+            val akun = list?.firstOrNull {
+                (userOrEmail.equals(it.optString("email"), true) ||
+                        userOrEmail.equals(it.optString("username"), true)) &&
+                        password == it.optString("password")
+            }
+            if (akun != null) {
+                session.registerUser(
+                    akun.optString("nama"), akun.optString("email"),
+                    akun.optString("username"), password
+                )
+                session.setLogin(true, userOrEmail)
+                bukaDashboard()
             } else {
                 Toast.makeText(this, "Email/Username atau password salah!", Toast.LENGTH_SHORT).show()
             }
         }
+    }
 
-        binding.root.setOnClickListener {
-            registerLauncher.launch(Intent(this, RegisterActivity::class.java))
-        }
+    private fun bukaDashboard() {
+        startActivity(Intent(this, MainActivity::class.java))
+        finish()
     }
 }

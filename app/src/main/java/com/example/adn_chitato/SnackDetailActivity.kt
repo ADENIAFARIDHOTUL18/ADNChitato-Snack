@@ -14,9 +14,7 @@ class SnackDetailActivity : AppCompatActivity() {
         binding = ActivitySnackDetailBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.toolbar.setNavigationOnClickListener {
-            finish()
-        }
+        binding.header.pasang("Mutu TBS") { finish() }
 
         binding.btnWebInfo.setOnClickListener {
             startActivity(Intent(this, WebInfoActivity::class.java))

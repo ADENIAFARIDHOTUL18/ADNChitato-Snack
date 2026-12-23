@@ -29,10 +29,7 @@ class SnackFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        binding.toolbar.setNavigationOnClickListener {
-            requireActivity().findViewById<BottomNavigationView>(R.id.bottomNav)
-                .selectedItemId = R.id.nav_dashboard
-        }
+        binding.header.pasang("Harga Sawit") { keDashboard() }
 
         binding.btnWebInfo.setOnClickListener {
             startActivity(Intent(requireContext(), WebInfoActivity::class.java))
