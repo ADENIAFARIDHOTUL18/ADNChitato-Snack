@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_login_simtos_pattern" android:fitsSystemWindows="true">
+<ImageView android:layout_width="match_parent" android:layout_height="90dp" android:layout_gravity="bottom" android:scaleType="fitXY" android:src="@drawable/bg_grass_bottom_simtos" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<include android:id="@+id/header" layout="@layout/header_simtos" />
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Judul" android:text="Kelola &amp; Riwayat Harga Sawit" />
+<TextView android:id="@+id/tvTbs" style="@style/S.Teks" android:text="" />
+<TextView android:id="@+id/tvBrondol" style="@style/S.Teks" android:text="" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnAjukan" style="@style/S.Tombol" android:text="+ INPUT HARGA BARU" />
+</LinearLayout>
+<com.google.android.material.tabs.TabLayout android:id="@+id/tabJenis" android:layout_width="match_parent" android:layout_height="wrap_content">
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TBS" />
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Brondolan" />
+</com.google.android.material.tabs.TabLayout>
+<ListView android:id="@+id/lvHarga" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginHorizontal="20dp" android:layout_marginTop="10dp" android:divider="@android:color/transparent" android:dividerHeight="10dp" />
+</LinearLayout>
+</FrameLayout>

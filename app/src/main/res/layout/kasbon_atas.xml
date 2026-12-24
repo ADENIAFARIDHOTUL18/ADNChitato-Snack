@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" >
+<LinearLayout style="@style/S.KartuGelap">
+<TextView style="@style/S.Judul" android:text="Data Pinjaman &amp; Kasbon" android:textColor="@color/white"/>
+<TextView style="@style/S.Gelap" android:text="Kelola kasbon petani &amp; pelunasan." />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnAjukanKasbon" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="+ AJUKAN PINJAMAN" android:textColor="@color/text_primary" app:backgroundTint="@color/sawit_gold" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" >
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView style="@style/S.Gelap" android:text="Total Kasbon" />
+<TextView android:id="@+id/tvTotal" style="@style/S.Gelap" android:text="Rp 0" />
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView style="@style/S.Gelap" android:text="Aktif" />
+<TextView android:id="@+id/tvAktif" style="@style/S.Gelap" android:text="0" />
+</LinearLayout>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView style="@style/S.Gelap" android:text="Lunas" />
+<TextView android:id="@+id/tvLunas" style="@style/S.Gelap" android:text="0" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>
+<EditText android:id="@+id/etCari" style="@style/S.Input" android:hint="Cari nama peminjam..." android:inputType="text" android:text="" />
+<com.google.android.material.tabs.TabLayout android:id="@+id/tabStatus" android:layout_width="match_parent" android:layout_height="wrap_content">
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Semua" />
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Aktif" />
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lunas" />
+</com.google.android.material.tabs.TabLayout>
+</LinearLayout>

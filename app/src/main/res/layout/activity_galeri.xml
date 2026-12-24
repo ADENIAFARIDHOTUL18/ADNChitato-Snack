@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_login_simtos_pattern" android:fitsSystemWindows="true">
+<ImageView android:layout_width="match_parent" android:layout_height="90dp" android:layout_gravity="bottom" android:scaleType="fitXY" android:src="@drawable/bg_grass_bottom_simtos" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<include android:id="@+id/header" layout="@layout/header_simtos" />
+<TextView android:id="@+id/tvKosong" style="@style/S.Teks" android:text="Belum ada foto. Ambil lewat Kamera &amp; QR." android:gravity="center" android:padding="16dp"/>
+<GridView android:id="@+id/gvFoto" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_margin="16dp" android:numColumns="3" android:horizontalSpacing="6dp" android:verticalSpacing="6dp" />
+</LinearLayout>
+</FrameLayout>

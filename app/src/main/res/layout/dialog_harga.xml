@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="20dp">
+<LinearLayout style="@style/S.KartuGelap">
+<TextView style="@style/S.Judul" android:text="PERBARUI HARGA SAWIT" android:textColor="@color/white" android:gravity="center"/>
+<TextView style="@style/S.Gelap" android:text="Pilih jenis harga yang mau diperbarui" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout style="@style/S.Kartu">
+<RadioGroup android:id="@+id/rgJenis" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<RadioButton android:id="@+id/rbTbs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Harga TBS" />
+<RadioButton android:id="@+id/rbBrondol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Brondolan" />
+</RadioGroup>
+<EditText android:id="@+id/etHarga" style="@style/S.Input" android:hint="Harga (Rp/Kg)" android:inputType="number" android:text="" />
+<TextView android:id="@+id/tvSelisih" style="@style/S.Teks" android:text="" android:padding="10dp" android:background="@drawable/bg_lencana"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" >
+<Button android:id="@+id/btnBatal" style="@style/S.Cepat" android:text="BATAL" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnSimpanHarga" style="@style/S.Cepat" android:focusable="false" android:textColor="@color/white" app:backgroundTint="@color/sawit_green_primary" android:text="SIMPAN HARGA" />
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>

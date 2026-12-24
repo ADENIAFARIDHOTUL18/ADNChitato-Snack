@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="10dp">
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Judul" android:text="LAPORAN TRANSAKSI PERUSAHAAN" />
+<TextView style="@style/S.Teks" android:text="Pengeluaran timbangan &amp; pinjaman kasbon secara berkala." />
+<com.google.android.material.tabs.TabLayout android:id="@+id/tabPeriode" android:layout_width="match_parent" android:layout_height="wrap_content">
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Harian" />
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bulanan" />
+<com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tahunan" />
+</com.google.android.material.tabs.TabLayout>
+<TextView android:id="@+id/tvFilter" style="@style/S.Teks" android:text="" />
+</LinearLayout>
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Teks" android:text="TOTAL PEMBELIAN KELAPA SAWIT" />
+<TextView android:id="@+id/tvBeli" style="@style/S.Angka" android:text="Rp 0" android:textColor="#0F766E"/>
+<TextView android:id="@+id/tvBerat" style="@style/S.Teks" android:text="" />
+</LinearLayout>
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Teks" android:text="ALOKASI KASBON BERJALAN" />
+<TextView android:id="@+id/tvAktif" style="@style/S.Angka" android:text="Rp 0" android:textColor="@color/sawit_red"/>
+<TextView android:id="@+id/tvLunas" style="@style/S.Teks" android:text="Sudah lunas: Rp 0" />
+</LinearLayout>
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Judul" android:text="RINCIAN TRANSAKSI MASUK" />
+</LinearLayout>
+</LinearLayout>
