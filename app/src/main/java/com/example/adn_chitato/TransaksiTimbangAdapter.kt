@@ -14,6 +14,7 @@ class TransaksiTimbangAdapter(
         private val binding: ItemTransaksiTimbangBinding
     ) : RecyclerView.ViewHolder(binding.root) {
         fun bind(item: TransaksiTimbang) {
+            binding.tvItemNomor.text = "${bindingAdapterPosition + 1}"
             binding.tvItemPetani.text = item.namaPetani
             binding.tvItemNetto.text = "Netto: ${item.beratNetto} • ${item.waktu}"
             binding.tvItemTotal.text = item.totalBayar
@@ -33,9 +34,4 @@ class TransaksiTimbangAdapter(
     }
 
     override fun getItemCount(): Int = listTransaksi.size
-
-    fun tambahData(transaksi: TransaksiTimbang) {
-        listTransaksi.add(0, transaksi)
-        notifyItemInserted(0)
-    }
 }

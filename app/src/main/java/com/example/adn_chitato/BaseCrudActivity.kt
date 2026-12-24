@@ -38,16 +38,16 @@ abstract class BaseCrudActivity : AppCompatActivity() {
         binding = ActivityCrudBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.tvJudul.text = judul
+        binding.header.pasang(judul) { finish() }
         binding.btnTambah.text = labelTambah
         binding.tvLabelTotal.text = labelTotal
         binding.rvData.layoutManager = LinearLayoutManager(this)
         binding.rvData.adapter = adapter
-
-        binding.btnBack.setOnClickListener { finish() }
         binding.btnTambah.setOnClickListener { tampilForm(null) }
 
         muatData()
+        // dibuka dari tombol "Ajukan": langsung tampilkan form
+        if (intent.getBooleanExtra("tambah", false)) tampilForm(null)
     }
 
     // READ

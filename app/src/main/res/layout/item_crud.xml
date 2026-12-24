@@ -43,7 +43,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="Nama"
-                    android:textColor="#1B3B2B"
+                    android:textColor="#1E3620"
                     android:textSize="15sp"
                     android:textStyle="bold" />
 
@@ -106,7 +106,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Rp 0"
-                    android:textColor="#E59800"
+                    android:textColor="#F5B82E"
                     android:textSize="17sp"
                     android:textStyle="bold" />
 
@@ -129,7 +129,7 @@
                 android:paddingEnd="16dp"
                 android:paddingBottom="8dp"
                 android:text="Edit"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textSize="12.5sp"
                 android:textStyle="bold" />
 

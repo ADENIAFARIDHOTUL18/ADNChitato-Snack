@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">SIMTOS - Sistem Toke Sawit</string>
     <string name="brand_title">SISTEM TOKE SAWIT</string>
-    <string name="brand_subtitle">UD. Toke Sawit Berkah</string>
+    <string name="brand_subtitle">SIMTOS</string>
     <string name="brand_admin">SIMTOS ADMIN</string>
 
     <!-- Login -->

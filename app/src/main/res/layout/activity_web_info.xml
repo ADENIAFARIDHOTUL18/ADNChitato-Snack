@@ -1,22 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical">
-
-    <com.google.android.material.appbar.MaterialToolbar
-        android:id="@+id/toolbar"
-        android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:background="#1B3B2B"
-        app:navigationIcon="@drawable/ic_back"
-        app:navigationIconTint="#FFFFFF"
-        app:title="Portal Info &amp; Harga Sawit"
-        app:titleTextColor="#FFFFFF" />
-
-    <WebView
-        android:id="@+id/webView"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/bg_login_simtos_pattern" android:fitsSystemWindows="true">
+<ImageView android:layout_width="match_parent" android:layout_height="90dp" android:layout_gravity="bottom" android:scaleType="fitXY" android:src="@drawable/bg_grass_bottom_simtos" android:importantForAccessibility="no" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<include android:id="@+id/header" layout="@layout/header_simtos" />
+<WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="12dp" />
 </LinearLayout>
+</FrameLayout>

@@ -1,36 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:background="@drawable/bg_card_grid_simtos"
-    android:orientation="vertical"
-    android:padding="14dp">
-
-    <TextView
-        android:id="@+id/tvKasbonNama"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Pak Budi Santoso • Belum Lunas"
-        android:textColor="#D97706"
-        android:textSize="12sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:id="@+id/tvKasbonNominal"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="Rp 5.000.000"
-        android:textColor="#DC2626"
-        android:textSize="18sp"
-        android:textStyle="bold" />
-
-    <TextView
-        android:id="@+id/tvKasbonKet"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="2dp"
-        android:text="Keperluan: Pembelian Pupuk NPK"
-        android:textColor="#64748B"
-        android:textSize="12sp" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="14dp" android:background="@drawable/bg_card">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" >
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/tvTanggal" style="@style/S.Teks" android:text="" />
+<TextView android:id="@+id/tvKasbonNama" style="@style/S.Judul" android:text="" />
+</LinearLayout>
+<TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="12dp" android:paddingVertical="4dp" android:background="@drawable/bg_lencana" />
+</LinearLayout>
+<TextView android:id="@+id/tvKasbonNominal" style="@style/S.Judul" android:text="" android:textColor="@color/sawit_red"/>
+<TextView android:id="@+id/tvKasbonKet" style="@style/S.Teks" android:text="" android:padding="8dp" android:background="@drawable/bg_input"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" >
+<com.google.android.material.button.MaterialButton android:id="@+id/btnBayar" style="@style/S.Cepat" android:focusable="false" android:textColor="@color/white" app:backgroundTint="#F5A623" android:text="Bayar" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnLunas" style="@style/S.Cepat" android:focusable="false" android:textColor="@color/white" app:backgroundTint="#0F9D6E" android:text="Lunas" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnNota" style="@style/S.Cepat" android:focusable="false" android:textColor="@color/white" app:backgroundTint="#0EA5C6" android:text="Nota" />
+</LinearLayout>
 </LinearLayout>

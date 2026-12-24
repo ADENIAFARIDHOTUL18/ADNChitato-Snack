@@ -13,7 +13,7 @@
         app:cardBackgroundColor="#FFFFFF"
         app:cardCornerRadius="105dp"
         app:cardElevation="6dp"
-        app:strokeColor="#1B3B2B"
+        app:strokeColor="#1E3620"
         app:strokeWidth="2dp">
 
         <ImageView
@@ -32,7 +32,7 @@
         android:layout_marginTop="28dp"
         android:gravity="center"
         android:text="Catat Timbangan TBS Akurat"
-        android:textColor="#1B3B2B"
+        android:textColor="#1E3620"
         android:textSize="22sp"
         android:textStyle="bold" />
 

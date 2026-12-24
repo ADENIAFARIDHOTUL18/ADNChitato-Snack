@@ -38,6 +38,7 @@ class TimbanganCrudActivity : BaseCrudActivity() {
             f.etHarga.setText(angka(item.optDouble("harga_per_kg")))
         }
 
+        if (item == null) f.etHarga.setText(HargaStore.tbs(this).toString())
         val updatePreview = {
             val berat = f.etBerat.text.toString().toDoubleOrNull() ?: 0.0
             val harga = f.etHarga.text.toString().toDoubleOrNull() ?: 0.0

@@ -14,9 +14,7 @@ class WebInfoActivity : AppCompatActivity() {
         binding = ActivityWebInfoBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.toolbar.setNavigationOnClickListener {
-            finish()
-        }
+        binding.header.pasang("Info Sawit") { finish() }
 
         binding.webView.apply {
             settings.javaScriptEnabled = true

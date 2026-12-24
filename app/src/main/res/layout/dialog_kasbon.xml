@@ -1,176 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:fillViewport="false">
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_card">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="18dp">
+<LinearLayout style="@style/S.KartuGelap">
+<TextView android:id="@+id/tvDialogJudul" style="@style/S.Gelap" android:text="" android:gravity="center"/>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@drawable/bg_dialog_round"
-        android:orientation="vertical"
-        android:padding="22dp">
-
-        <TextView
-            android:id="@+id/tvDialogJudul"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Form"
-            android:textColor="#1B3B2B"
-            android:textSize="19sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="2dp"
-            android:text="UD. Toke Sawit Berkah • Panel RAM"
-            android:textColor="#26533D"
-            android:textSize="12sp" />
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            app:boxBackgroundColor="#F1F8F4"
-            app:boxBackgroundMode="outline"
-            app:boxCornerRadiusBottomEnd="14dp"
-            app:boxCornerRadiusBottomStart="14dp"
-            app:boxCornerRadiusTopEnd="14dp"
-            app:boxCornerRadiusTopStart="14dp"
-            app:boxStrokeColor="#26533D"
-            app:hintEnabled="false">
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etNama"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:hint="Nama petani"
-                android:inputType="textPersonName"
-                android:paddingStart="16dp"
-                android:paddingEnd="16dp"
-                android:textColor="#1B3B2B"
-                android:textColorHint="#6E8578"
-                android:textSize="13.5sp" />
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            app:boxBackgroundColor="#F1F8F4"
-            app:boxBackgroundMode="outline"
-            app:boxCornerRadiusBottomEnd="14dp"
-            app:boxCornerRadiusBottomStart="14dp"
-            app:boxCornerRadiusTopEnd="14dp"
-            app:boxCornerRadiusTopStart="14dp"
-            app:boxStrokeColor="#26533D"
-            app:hintEnabled="false">
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etNominal"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:hint="Nominal pinjaman (Rp)"
-                android:inputType="numberDecimal"
-                android:paddingStart="16dp"
-                android:paddingEnd="16dp"
-                android:textColor="#1B3B2B"
-                android:textColorHint="#6E8578"
-                android:textSize="13.5sp" />
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            app:boxBackgroundColor="#F1F8F4"
-            app:boxBackgroundMode="outline"
-            app:boxCornerRadiusBottomEnd="14dp"
-            app:boxCornerRadiusBottomStart="14dp"
-            app:boxCornerRadiusTopEnd="14dp"
-            app:boxCornerRadiusTopStart="14dp"
-            app:boxStrokeColor="#26533D"
-            app:hintEnabled="false">
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/etKeterangan"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:hint="Keterangan (Pupuk / Panen)"
-                android:inputType="text"
-                android:paddingStart="16dp"
-                android:paddingEnd="16dp"
-                android:textColor="#1B3B2B"
-                android:textColorHint="#6E8578"
-                android:textSize="13.5sp" />
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="14dp"
-            android:text="Status"
-            android:textColor="#1B3B2B"
-            android:textSize="12.5sp"
-            android:textStyle="bold" />
-
-        <com.google.android.material.chip.ChipGroup
-            android:id="@+id/cgStatus"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            app:selectionRequired="true"
-            app:singleSelection="true">
-
-            <com.google.android.material.chip.Chip
-                android:id="@+id/chipAktif"
-                style="@style/Widget.MaterialComponents.Chip.Choice"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:checked="true"
-                android:text="Aktif" />
-
-            <com.google.android.material.chip.Chip
-                android:id="@+id/chipLunas"
-                style="@style/Widget.MaterialComponents.Chip.Choice"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Lunas" />
-        </com.google.android.material.chip.ChipGroup>
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:orientation="horizontal">
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnBatal"
-                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
-                android:layout_width="0dp"
-                android:layout_height="50dp"
-                android:layout_marginEnd="6dp"
-                android:layout_weight="1"
-                android:text="Batal"
-                android:textAllCaps="false"
-                android:textColor="#1B3B2B"
-                android:textStyle="bold"
-                app:cornerRadius="25dp"
-                app:strokeColor="#1B3B2B" />
-
-            <com.google.android.material.button.MaterialButton
-                android:id="@+id/btnSimpan"
-                android:layout_width="0dp"
-                android:layout_height="50dp"
-                android:layout_marginStart="6dp"
-                android:layout_weight="1"
-                android:backgroundTint="#1B3B2B"
-                android:text="Simpan"
-                android:textAllCaps="false"
-                android:textColor="#FFFFFF"
-                android:textStyle="bold"
-                app:cornerRadius="25dp" />
-        </LinearLayout>
-    </LinearLayout>
+<TextView style="@style/S.Judul" android:text="FORM PENGAJUAN KASBON" android:textColor="@color/white" android:gravity="center"/>
+<TextView style="@style/S.Gelap" android:text="Input pinjaman / kasbon petani sawit" android:gravity="center"/>
+</LinearLayout>
+<LinearLayout style="@style/S.Kartu">
+<TextView style="@style/S.Teks" android:text="PILIH PETANI *" />
+<EditText android:id="@+id/etNama" style="@style/S.Input" android:hint="Nama petani" android:inputType="text" android:text="" />
+<TextView style="@style/S.Teks" android:text="JUMLAH PINJAMAN (RP) *" />
+<EditText android:id="@+id/etNominal" style="@style/S.Input" android:hint="0" android:inputType="numberDecimal" android:text="" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" >
+<Button android:id="@+id/btn500" style="@style/S.Cepat" android:text="+500 Rb" />
+<Button android:id="@+id/btn1jt" style="@style/S.Cepat" android:text="+1 Juta" />
+<Button android:id="@+id/btn2jt" style="@style/S.Cepat" android:text="+2 Juta" />
+</LinearLayout>
+<TextView style="@style/S.Teks" android:text="KETERANGAN PINJAMAN" />
+<EditText android:id="@+id/etKeterangan" style="@style/S.Input" android:hint="Contoh: beli pupuk NPK" android:inputType="textMultiLine" android:text="" />
+<com.google.android.material.chip.ChipGroup android:id="@+id/cgStatus" android:layout_width="match_parent" android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true">
+<com.google.android.material.chip.Chip android:id="@+id/chipAktif" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Aktif" android:checked="true" />
+<com.google.android.material.chip.Chip android:id="@+id/chipLunas" style="@style/Widget.MaterialComponents.Chip.Choice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Lunas" android:checked="false" />
+</com.google.android.material.chip.ChipGroup>
+<com.google.android.material.button.MaterialButton android:id="@+id/btnSimpan" style="@style/S.Tombol" android:text="✓ SIMPAN PENGAJUAN" />
+<com.google.android.material.button.MaterialButton android:id="@+id/btnBatal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BATAL" android:textColor="@color/text_primary" app:backgroundTint="#EEF1F4" />
+</LinearLayout>
+</LinearLayout>
 </ScrollView>

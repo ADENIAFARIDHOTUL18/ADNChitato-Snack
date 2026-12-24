@@ -1,51 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:layout_marginBottom="8dp"
-    android:background="@drawable/bg_card_grid_simtos"
-    android:gravity="center_vertical"
-    android:orientation="horizontal"
-    android:padding="12dp">
-
-    <ImageView
-        android:layout_width="34dp"
-        android:layout_height="34dp"
-        android:src="@drawable/ic_nav_scale"
-        app:tint="#1B3B2B" />
-
-    <LinearLayout
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="10dp"
-        android:layout_weight="1"
-        android:orientation="vertical">
-
-        <TextView
-            android:id="@+id/tvItemPetani"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Pak Anton Santoso"
-            android:textColor="#1E293B"
-            android:textSize="14sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/tvItemNetto"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Netto: 1.450 Kg • 09:15 WIB"
-            android:textColor="#64748B"
-            android:textSize="12sp" />
-    </LinearLayout>
-
-    <TextView
-        android:id="@+id/tvItemTotal"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Rp 3.552.500"
-        android:textColor="#15803D"
-        android:textSize="13sp"
-        android:textStyle="bold" />
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="10dp" android:padding="12dp" android:background="@drawable/bg_input">
+<TextView android:id="@+id/tvItemNomor" android:layout_width="34dp" android:layout_height="34dp" android:gravity="center" android:layout_marginEnd="10dp" android:background="@drawable/bg_lencana" />
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+<TextView android:id="@+id/tvItemPetani" style="@style/S.Judul" android:text="" />
+<TextView android:id="@+id/tvItemNetto" style="@style/S.Teks" android:text="" />
+</LinearLayout>
+<TextView android:id="@+id/tvItemTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textColor="@color/sawit_green_primary" />
 </LinearLayout>

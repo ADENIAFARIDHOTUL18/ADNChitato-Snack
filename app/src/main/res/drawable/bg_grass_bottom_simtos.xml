@@ -17,9 +17,9 @@
             Q350,42 360,55
             L360,110 Z" />
 
-    <!-- Layer 2: Semak depan (Hijau Tua Primary Dark #1B3B2B) -->
+    <!-- Layer 2: Semak depan (Hijau Tua Primary Dark #1E3620) -->
     <path
-        android:fillColor="#1B3B2B"
+        android:fillColor="#1E3620"
         android:pathData="M0,110 L0,78
             Q30,52 68,72
             Q105,42 145,68

@@ -14,7 +14,7 @@
         android:fontFamily="@font/poppins"
         android:letterSpacing="0.02"
         android:text="SISTEM TOKE SAWIT"
-        android:textColor="#1B3B2B"
+        android:textColor="#1E3620"
         android:textSize="23sp"
         android:textStyle="bold"
         app:layout_constraintEnd_toEndOf="parent"
@@ -28,7 +28,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="2dp"
         android:fontFamily="@font/poppins"
-        android:text="UD. Toke Sawit Berkah • Panel RAM"
+        android:text="SIMTOS • Panel RAM"
         android:textColor="#26533D"
         android:textSize="13sp"
         app:layout_constraintEnd_toEndOf="parent"
@@ -81,7 +81,7 @@
                     android:inputType="textEmailAddress"
                     android:paddingStart="16dp"
                     android:paddingEnd="16dp"
-                    android:textColor="#1B3B2B"
+                    android:textColor="#1E3620"
                     android:textColorHint="#6E8578"
                     android:textSize="13.5sp" />
             </com.google.android.material.textfield.TextInputLayout>
@@ -111,7 +111,7 @@
                     android:inputType="textPassword"
                     android:paddingStart="16dp"
                     android:paddingEnd="16dp"
-                    android:textColor="#1B3B2B"
+                    android:textColor="#1E3620"
                     android:textColorHint="#6E8578"
                     android:textSize="13.5sp" />
             </com.google.android.material.textfield.TextInputLayout>
@@ -135,7 +135,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="52dp"
                 android:layout_marginTop="14dp"
-                android:backgroundTint="#1B3B2B"
+                android:backgroundTint="#1E3620"
                 android:fontFamily="@font/poppins"
                 android:text="Masuk ke Sistem"
                 android:textAllCaps="false"
@@ -154,7 +154,7 @@
                 android:fontFamily="@font/poppins"
                 android:padding="4dp"
                 android:text="Belum punya akun? Daftar Sekarang"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textSize="12sp"
                 android:textStyle="bold" />
         </LinearLayout>

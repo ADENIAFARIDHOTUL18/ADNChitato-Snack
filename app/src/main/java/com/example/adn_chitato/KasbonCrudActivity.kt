@@ -49,6 +49,12 @@ class KasbonCrudActivity : BaseCrudActivity() {
             }
         }
 
+        listOf(f.btn500 to 500000, f.btn1jt to 1000000, f.btn2jt to 2000000).forEach { (tombol, tambah) ->
+            tombol.setOnClickListener {
+                val sekarang = f.etNominal.text.toString().toDoubleOrNull() ?: 0.0
+                f.etNominal.setText(angka(sekarang + tambah))
+            }
+        }
         f.btnBatal.setOnClickListener { dialog.dismiss() }
         f.btnSimpan.setOnClickListener {
             val nama = f.etNama.text.toString().trim()

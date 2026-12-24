@@ -24,7 +24,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Generator QR Code"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
@@ -46,8 +46,8 @@
                 app:boxCornerRadiusBottomStart="14dp"
                 app:boxCornerRadiusTopEnd="14dp"
                 app:boxCornerRadiusTopStart="14dp"
-                app:boxStrokeColor="#1B3B2B"
-                app:hintTextColor="#1B3B2B">
+                app:boxStrokeColor="#1E3620"
+                app:hintTextColor="#1E3620">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/edtQrInput"
@@ -62,7 +62,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="52dp"
                 android:layout_marginTop="14dp"
-                android:backgroundTint="#E59800"
+                android:backgroundTint="#F5B82E"
                 android:text="Generate QR"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"

@@ -43,7 +43,7 @@
                 android:fontFamily="@font/poppins"
                 android:letterSpacing="0.02"
                 android:text="DAFTAR AKUN SIMTOS"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textSize="21sp"
                 android:textStyle="bold"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -57,7 +57,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
                 android:fontFamily="@font/poppins"
-                android:text="Registrasi Kasir / Admin UD. Toke Sawit Berkah"
+                android:text="Registrasi Kasir / Admin SIMTOS"
                 android:textColor="#26533D"
                 android:textSize="12sp"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -110,7 +110,7 @@
                             android:inputType="textPersonName"
                             android:paddingStart="14dp"
                             android:paddingEnd="14dp"
-                            android:textColor="#1B3B2B"
+                            android:textColor="#1E3620"
                             android:textColorHint="#6E8578"
                             android:textSize="13sp" />
                     </com.google.android.material.textfield.TextInputLayout>
@@ -138,7 +138,7 @@
                             android:inputType="textEmailAddress"
                             android:paddingStart="14dp"
                             android:paddingEnd="14dp"
-                            android:textColor="#1B3B2B"
+                            android:textColor="#1E3620"
                             android:textColorHint="#6E8578"
                             android:textSize="13sp" />
                     </com.google.android.material.textfield.TextInputLayout>
@@ -166,7 +166,7 @@
                             android:inputType="text"
                             android:paddingStart="14dp"
                             android:paddingEnd="14dp"
-                            android:textColor="#1B3B2B"
+                            android:textColor="#1E3620"
                             android:textColorHint="#6E8578"
                             android:textSize="13sp" />
                     </com.google.android.material.textfield.TextInputLayout>
@@ -196,7 +196,7 @@
                             android:inputType="textPassword"
                             android:paddingStart="14dp"
                             android:paddingEnd="14dp"
-                            android:textColor="#1B3B2B"
+                            android:textColor="#1E3620"
                             android:textColorHint="#6E8578"
                             android:textSize="13sp" />
                     </com.google.android.material.textfield.TextInputLayout>
@@ -226,7 +226,7 @@
                             android:inputType="textPassword"
                             android:paddingStart="14dp"
                             android:paddingEnd="14dp"
-                            android:textColor="#1B3B2B"
+                            android:textColor="#1E3620"
                             android:textColorHint="#6E8578"
                             android:textSize="13sp" />
                     </com.google.android.material.textfield.TextInputLayout>
@@ -237,7 +237,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="50dp"
                         android:layout_marginTop="16dp"
-                        android:backgroundTint="#1B3B2B"
+                        android:backgroundTint="#1E3620"
                         android:fontFamily="@font/poppins"
                         android:text="Daftar Sekarang"
                         android:textAllCaps="false"
@@ -256,7 +256,7 @@
                         android:fontFamily="@font/poppins"
                         android:padding="4dp"
                         android:text="Sudah punya akun? Masuk di sini"
-                        android:textColor="#1B3B2B"
+                        android:textColor="#1E3620"
                         android:textSize="12sp"
                         android:textStyle="bold" />
                 </LinearLayout>

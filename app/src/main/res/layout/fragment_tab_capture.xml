@@ -24,7 +24,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Foto Bukti Timbangan"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textSize="16sp"
                 android:textStyle="bold" />
 
@@ -57,7 +57,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="52dp"
                 android:layout_marginTop="16dp"
-                android:backgroundTint="#E59800"
+                android:backgroundTint="#F5B82E"
                 android:text="Ambil Foto"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"

@@ -14,7 +14,7 @@ class KameraQrActivity : AppCompatActivity() {
         binding = ActivityKameraQrBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.btnBack.setOnClickListener { finish() }
+        binding.header.pasang("Kamera & QR") { finish() }
 
         binding.viewPager.adapter = KameraQrTabsAdapter(this)
         val judulTab = listOf("Capture", "QR Code", "Scan")

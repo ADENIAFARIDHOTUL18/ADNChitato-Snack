@@ -13,8 +13,6 @@ class SnackFragment : Fragment() {
 
     private var _binding: FragmentSnackBinding? = null
     private val binding get() = _binding!!
-
-    private val hargaPerKuintal = 245000 // Rp 2.450/kg x 100 kg
     private val cpoPerKuintal = 23
     private val kernelPerKuintal = 5
     private val sortasiPerKuintal = 3
@@ -29,10 +27,7 @@ class SnackFragment : Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
 
-        binding.toolbar.setNavigationOnClickListener {
-            requireActivity().findViewById<BottomNavigationView>(R.id.bottomNav)
-                .selectedItemId = R.id.nav_dashboard
-        }
+        binding.header.pasang("Harga Sawit") { keDashboard() }
 
         binding.btnWebInfo.setOnClickListener {
             startActivity(Intent(requireContext(), WebInfoActivity::class.java))
@@ -55,21 +50,31 @@ class SnackFragment : Fragment() {
             startActivity(Intent.createChooser(sendIntent, getString(R.string.share_title)))
         }
 
-        fun hitung(jumlahKuintal: Int) {
-            binding.tvPackCount.text = getString(R.string.calc_pack, jumlahKuintal)
-            binding.tvCalcResult.text = getString(
-                R.string.calc_result,
-                hargaPerKuintal * jumlahKuintal,
-                cpoPerKuintal * jumlahKuintal,
-                kernelPerKuintal * jumlahKuintal,
-                sortasiPerKuintal * jumlahKuintal
-            )
+        binding.btnKelolaHarga.setOnClickListener {
+            startActivity(Intent(requireContext(), HargaActivity::class.java))
         }
 
-        hitung(binding.sliderPack.value.toInt())
         binding.sliderPack.addOnChangeListener { _, value, _ ->
-            hitung(value.toInt())
+            tampilSimulasi()
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        binding.tvHargaBerlaku.text = "${rupiah(HargaStore.tbs(requireContext()))} /kg"
+        tampilSimulasi()
+    }
+
+    private fun tampilSimulasi() {
+        val jumlahKuintal = binding.sliderPack.value.toInt()
+        binding.tvPackCount.text = getString(R.string.calc_pack, jumlahKuintal)
+        binding.tvCalcResult.text = getString(
+            R.string.calc_result,
+            HargaStore.tbs(requireContext()) * 100 * jumlahKuintal,
+            cpoPerKuintal * jumlahKuintal,
+            kernelPerKuintal * jumlahKuintal,
+            sortasiPerKuintal * jumlahKuintal
+        )
     }
 
     override fun onDestroyView() {

@@ -61,8 +61,6 @@ class SessionManager(context: Context) {
 
     fun isLoggedIn(): Boolean = prefs.getBoolean(KEY_IS_LOGIN, false)
 
-    fun isLogin(): Boolean = isLoggedIn()
-
     fun getNama(): String = prefs.getString(KEY_NAMA, "Admin RAM Sawit") ?: "Admin RAM Sawit"
 
     fun getEmail(): String = prefs.getString(KEY_EMAIL, "admin@simtos.id") ?: "admin@simtos.id"
@@ -76,6 +74,4 @@ class SessionManager(context: Context) {
             apply()
         }
     }
-
-    fun clearSession() = logout()
 }

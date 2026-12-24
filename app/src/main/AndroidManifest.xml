@@ -12,9 +12,9 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/logo_simtos"
         android:label="@string/app_name"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:roundIcon="@drawable/logo_simtos"
         android:supportsRtl="true"
         android:theme="@style/Theme.ADNChitato">
         <activity
@@ -63,6 +63,10 @@
         <activity
             android:name=".KameraQrActivity"
             android:exported="false" />
+        <activity android:name=".GaleriActivity" android:exported="false" />
+        <activity android:name=".HargaActivity" android:exported="false" />
+        <activity android:name=".CatatanActivity" android:exported="false" />
+        <activity android:name=".CuacaActivity" android:exported="false" />
     </application>
 
 </manifest>

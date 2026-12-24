@@ -17,72 +17,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 
-    <!-- Tombol kembali -->
-    <ImageView
-        android:id="@+id/btnBack"
-        android:layout_width="40dp"
-        android:layout_height="40dp"
-        android:layout_marginStart="14dp"
-        android:layout_marginTop="12dp"
-        android:background="@drawable/bg_circle_logo_simtos"
-        android:contentDescription="Kembali"
-        android:elevation="4dp"
-        android:padding="9dp"
-        android:src="@drawable/ic_back"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:tint="#1B3B2B" />
-
-    <!-- Logo bulat di kanan atas -->
-    <FrameLayout
-        android:id="@+id/frameLogo"
-        android:layout_width="52dp"
-        android:layout_height="52dp"
-        android:layout_marginTop="6dp"
-        android:layout_marginEnd="20dp"
-        android:background="@drawable/bg_circle_logo_simtos"
-        android:elevation="6dp"
-        android:padding="8dp"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent">
-
-        <ImageView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:contentDescription="Logo SIMTOS"
-            android:scaleType="fitCenter"
-            android:src="@drawable/logo_simtos" />
-    </FrameLayout>
-
-    <TextView
-        android:id="@+id/tvJudul"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="20dp"
-        android:layout_marginTop="14dp"
-        android:layout_marginEnd="12dp"
-        android:letterSpacing="0.02"
-        android:text="Data"
-        android:textColor="#1B3B2B"
-        android:textSize="22sp"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toStartOf="@id/frameLogo"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/btnBack" />
-
-    <TextView
-        android:id="@+id/tvSubjudul"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="20dp"
-        android:layout_marginEnd="12dp"
-        android:text="UD. Toke Sawit Berkah • Panel RAM"
-        android:textColor="#26533D"
-        android:textSize="12.5sp"
-        app:layout_constraintEnd_toStartOf="@id/frameLogo"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvJudul" />
-
     <!-- Kartu ringkasan -->
     <LinearLayout
         android:id="@+id/cardRingkasan"
@@ -97,7 +31,7 @@
         android:padding="18dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/tvSubjudul">
+        app:layout_constraintTop_toBottomOf="@id/header">
 
         <LinearLayout
             android:layout_width="wrap_content"
@@ -108,7 +42,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Jumlah Data"
-                android:textColor="#B7D3C4"
+                android:textColor="#BFD0BC"
                 android:textSize="11.5sp" />
 
             <TextView
@@ -139,7 +73,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Total"
-                android:textColor="#B7D3C4"
+                android:textColor="#BFD0BC"
                 android:textSize="11.5sp" />
 
             <TextView
@@ -161,7 +95,7 @@
         android:layout_marginStart="20dp"
         android:layout_marginTop="14dp"
         android:layout_marginEnd="20dp"
-        android:backgroundTint="#E59800"
+        android:backgroundTint="#F5B82E"
         android:text="+ Tambah"
         android:textAllCaps="false"
         android:textColor="#FFFFFF"
@@ -205,11 +139,12 @@
         android:id="@+id/progress"
         android:layout_width="36dp"
         android:layout_height="36dp"
-        android:indeterminateTint="#1B3B2B"
+        android:indeterminateTint="#1E3620"
         android:visibility="gone"
         app:layout_constraintBottom_toBottomOf="@id/rvData"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@id/rvData" />
 
+<include android:id="@+id/header" layout="@layout/header_simtos" android:layout_width="0dp" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

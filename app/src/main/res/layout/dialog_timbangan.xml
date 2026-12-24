@@ -17,7 +17,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Form"
-            android:textColor="#1B3B2B"
+            android:textColor="#1E3620"
             android:textSize="19sp"
             android:textStyle="bold" />
 
@@ -25,7 +25,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="2dp"
-            android:text="UD. Toke Sawit Berkah • Panel RAM"
+            android:text="SIMTOS • Panel RAM"
             android:textColor="#26533D"
             android:textSize="12sp" />
 
@@ -50,7 +50,7 @@
                 android:inputType="textPersonName"
                 android:paddingStart="16dp"
                 android:paddingEnd="16dp"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textColorHint="#6E8578"
                 android:textSize="13.5sp" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -76,7 +76,7 @@
                 android:inputType="numberDecimal"
                 android:paddingStart="16dp"
                 android:paddingEnd="16dp"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textColorHint="#6E8578"
                 android:textSize="13.5sp" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -102,7 +102,7 @@
                 android:inputType="numberDecimal"
                 android:paddingStart="16dp"
                 android:paddingEnd="16dp"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textColorHint="#6E8578"
                 android:textSize="13.5sp" />
         </com.google.android.material.textfield.TextInputLayout>
@@ -133,10 +133,10 @@
                 android:layout_weight="1"
                 android:text="Batal"
                 android:textAllCaps="false"
-                android:textColor="#1B3B2B"
+                android:textColor="#1E3620"
                 android:textStyle="bold"
                 app:cornerRadius="25dp"
-                app:strokeColor="#1B3B2B" />
+                app:strokeColor="#1E3620" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnSimpan"
@@ -144,7 +144,7 @@
                 android:layout_height="50dp"
                 android:layout_marginStart="6dp"
                 android:layout_weight="1"
-                android:backgroundTint="#1B3B2B"
+                android:backgroundTint="#1E3620"
                 android:text="Simpan"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"

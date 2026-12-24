@@ -33,7 +33,7 @@ class OnboardingActivity : AppCompatActivity() {
             OnboardingItem(
                 R.drawable.ic_nav_wallet,
                 "Kelola Kasbon Petani Rapi",
-                "Catat pinjaman pupuk maupun biaya panen petani dengan transparan dan terintegrasi di UD. Toke Sawit Berkah."
+                "Catat pinjaman pupuk maupun biaya panen petani dengan transparan dan terintegrasi di SIMTOS."
             )
         )
 
